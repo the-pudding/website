@@ -62,16 +62,13 @@
 {/each}
 
 <style>
-  h1, h2 {
+  h1,
+  h2 {
     font-family: var(--serif);
   }
 
   p {
     font-family: var(--sans);
-  }
-
-  .hero-text p {
-    font-family: var(--serif) !important;
   }
 
   :global(#contributors ul) {
